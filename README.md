@@ -53,3 +53,10 @@ so the file name does not matter.
 
 `scripts/register-watcher.ps1` registers a Windows scheduled task that runs `npm run watch` at logon.
 Run it once from an elevated PowerShell if you want the inbox picked up automatically.
+
+## Checking compatibility after game updates
+
+Before ingesting a new-format save, run `npm run check-save -- <save> [older-snapshot.json.gz]`.
+This parses and merges in a unique OS temporary directory, checks counts/selected statistics,
+and reports observed schema additions/type changes when a baseline is supplied. It never consumes
+inbox files, changes production data, or publishes. See `COMPATIBILITY-1.12.1.md` for the 2135 audit.

@@ -14,7 +14,8 @@
     "preview": "astro preview",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "status": "node --import tsx ingest/cli.ts status",
-    "publish": "node --max-old-space-size=8192 --import tsx ingest/cli.ts publish"
+    "publish": "node --max-old-space-size=8192 --import tsx ingest/cli.ts publish",
+    "check-save": "node --max-old-space-size=8192 --import tsx scripts/check-save.ts"
   },
   "dependencies": {
     "astro": "^7.3.1"
